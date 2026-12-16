@@ -1,18 +1,18 @@
 {
-  "actualizado": "15-12-2026 07:52",
+  "actualizado": "16-12-2026 01:40",
   "puerto": {
     "estado": "Ver SITPORT",
     "condicion": "Ver SITPORT",
     "numero": "—",
-    "emitida": "15-12-2026 07:52",
+    "emitida": "16-12-2026 01:40",
     "fuente": "manual",
     "nota": "Consultar sitport.directemar.cl para estado actualizado"
   },
   "ventilacion": {
     "codigo": "R",
     "estado": "Regular",
-    "hora_actual": "13:00",
-    "actualizado": "15-12-2026 07:52"
+    "hora_actual": "9:16",
+    "actualizado": "16-12-2026 01:39"
   },
   "inversion": {
     "estado": "Sin datos",
