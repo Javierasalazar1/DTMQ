@@ -1,10 +1,10 @@
 {
-  "actualizado": "25-12-2026 14:27",
+  "actualizado": "25-12-2026 20:58",
   "puerto": {
     "estado": "Ver SITPORT",
     "condicion": "Ver SITPORT",
     "numero": "—",
-    "emitida": "25-12-2026 14:27",
+    "emitida": "25-12-2026 20:58",
     "fuente": "manual",
     "nota": "Consultar sitport.directemar.cl para estado actualizado"
   },
@@ -12,7 +12,7 @@
     "codigo": "R",
     "estado": "Regular",
     "hora_actual": "9:16",
-    "actualizado": "25-12-2026 14:26"
+    "actualizado": "25-12-2026 20:57"
   },
   "inversion": {
     "estado": "Sin datos",
